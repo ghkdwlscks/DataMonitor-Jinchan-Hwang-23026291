@@ -1,0 +1,5 @@
+{
+  "S-001": {"sample_id": "S-001", "stock": 10},
+  "S-002": {"sample_id": "S-002", "stock": 0},
+  "S-003": {"sample_id": "S-003", "stock": 3}
+}
